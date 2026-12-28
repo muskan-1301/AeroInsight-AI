@@ -1,0 +1,31 @@
+review,rating,group
+The gate agent was rude and the cancelled flight left us stranded.,1,disruption
+A late departure meant I missed my connection.,2,disruption
+There was a delay but the rebooking process was acceptable.,3,disruption
+Helpful staff found an alternate connection after the delay.,4,disruption
+Quick rebooking and a friendly agent rescued my evening.,5,disruption
+The airline lost my suitcase and offered no update.,1,luggage
+My bag arrived late and support was slow.,2,luggage
+The baggage took a while to arrive.,3,luggage
+The baggage desk gave a helpful update about my bag.,4,luggage
+Quick baggage delivery and a smooth pickup.,5,luggage
+The seat was broken and the cabin was dirty.,1,comfort
+The cabin felt cold and the seat was not comfortable.,2,comfort
+The seats were standard with average legroom.,3,comfort
+A comfortable seat and a clean cabin made the trip pleasant.,4,comfort
+Excellent legroom and comfortable seats throughout.,5,comfort
+Rude crew ignored every request for water.,1,service
+The staff were not helpful when I asked for assistance.,2,service
+The crew answered my question and continued the service.,3,service
+Friendly crew gave clear instructions and helped my family.,4,service
+Excellent service from a polite and helpful crew.,5,service
+The food was terrible and the meal arrived cold.,1,catering
+Poor meal selection and no water during the service.,2,catering
+The food was simple and the drink choices were limited.,3,catering
+A good meal and prompt drinks made the flight easier.,4,catering
+Excellent food and friendly staff at every meal.,5,catering
+The agent gave awful advice and my luggage was lost.,1,arrival
+The connection was slow and the shuttle was late.,2,arrival
+The arrival process was ordinary with some waiting.,3,arrival
+A polite agent gave good directions to the transfer desk.,4,arrival
+A smooth arrival and quick transfer with helpful staff.,5,arrival
