@@ -49,8 +49,3 @@ ssh -L 8501:127.0.0.1:8501 USER@INSTANCE
 
 Open `http://localhost:8501`. EC2 hosting was documented for the course demo and was not deployed during verification.
 
-## Reference and attribution
-
-Hridayjit Nanda’s [BritishAirwaysAI](https://github.com/HridayjitNanda1/AI-Driven-Predictive-Customer-Satisfaction-and-Personalized-Experience-Recommendations) and accompanying Saras sample report informed the assignment scope. The reference repository declared no code license at inspection. AeroInsight uses newly written code, reviews and documentation. It contains no upstream code, dataset, charts or saved model files.
-
-[Simple viva notes](VIVA.md)
